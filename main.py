@@ -1,3 +1,5 @@
+"""Earnings Beat Believers: one line calling AI stocks over Bitcoin."""
+
 import os
 
 LINE = "AI stocks will beat Bitcoin this year: earnings compound in cash, while Bitcoin only rises if new believers arrive \u2014 and high rates starve faith."
